@@ -1,0 +1,22 @@
+LIBRARY MANAGEMENT SYSTEM
+-------------------------
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: "Python 101" is already borrowed.
+Alice borrowed: Magazine: Science Today, Issue 42 (ID 2)
+Alice borrowed: DVD: Planet Earth, 90 minutes (ID 3)
+Could not borrow: Alice has reached the borrowing limit of 3 items.
+Alice's borrowed items: ['Python 101', 'Science Today', 'Planet Earth']
+Could not return: Bob has not borrowed "Python 101".
+Alice returned "Python 101". Late fee: Rs 6
+Could not borrow: "Science Today" is already borrowed.
+
+Late fees for 3 days:
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Science Today, Issue 42 (ID 2) -> late fee for 3 days: Rs 3
+DVD: Planet Earth, 90 minutes (ID 3) -> late fee for 3 days: Rs 15
+
+Encapsulation check:
+Cannot access book.__available directly (AttributeError).
+Book availability through is_available(): True
+
+Total items created: 4
